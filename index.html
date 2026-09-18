@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eva Barba Garcia — CV</title>
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2225%22 fill=%22%23C85A32%22/><text x=%2250%%22 y=%2255%%22 dominant-baseline=%22central%22 text-anchor=%22middle%22 fill=%22%23F5F2EB%22 font-family=%22Georgia, serif%22 font-size=%2245%22 font-weight=%22bold%22>CV</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Barra de controles: modo de visualización e idioma -->
+  <div class="barra-controles">
+    <div class="selector-modo">
+      <button class="btn-modo activo" data-modo="oscuro">Oscuro</button>
+      <button class="btn-modo" data-modo="claro">Claro</button>
+    </div>
+
+    <div class="selector-idiomas">
+      <button class="btn-lang activo" data-lang="es">ES</button>
+      <button class="btn-lang" data-lang="ca">CA</button>
+      <button class="btn-lang" data-lang="en">EN</button>
+    </div>
+  </div>
+
+  <header id="cv-header">
+    <!-- JS pinta: nombre, título, contacto -->
+  </header>
+
+  <nav id="nav-principal" aria-label="Navegación de secciones">
+    <div class="nav-contenido">
+      <span class="nav-nombre">Eva Barba</span>
+
+      <button id="btn-hamburguesa" aria-label="Abrir menú" aria-expanded="false">☰</button>
+
+      <ul id="nav-enlaces">
+        <li><a href="#perfil" id="nav-perfil">Perfil</a></li>
+        <li><a href="#competencias" id="nav-competencias">Competencias</a></li>
+        <li><a href="#proyectos" id="nav-proyectos">Proyectos</a></li>
+        <li><a href="#experiencia" id="nav-experiencia">Experiencia</a></li>
+        <li><a href="#educacion" id="nav-educacion">Educación</a></li>
+        <li><a href="#idiomas" id="nav-idiomas">Idiomas</a></li>
+        <li><a href="#certificaciones" id="nav-certificados">Certificados</a></li>
+        <li><a href="#logros" id="nav-reconocimientos">Reconocimientos</a></li>
+      </ul>
+
+      <div class="nav-acciones">
+        <div class="selector-modo">
+          <button class="btn-modo activo" data-modo="oscuro">Oscuro</button>
+          <button class="btn-modo" data-modo="claro">Claro</button>
+        </div>
+        <div class="selector-idiomas">
+          <button class="btn-lang activo" data-lang="es">ES</button>
+          <button class="btn-lang" data-lang="ca">CA</button>
+          <button class="btn-lang" data-lang="en">EN</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <section id="perfil">
+      <h2 id="titulo-perfil">Perfil</h2>
+      <div id="perfil-contenido"></div>
+    </section>
+
+    <section id="competencias">
+      <h2 id="titulo-competencias">Competencias</h2>
+      <div id="filtros-competencias"></div>
+      <div id="lista-competencias"></div>
+    </section>
+
+    <section id="proyectos">
+      <h2 id="titulo-proyectos">Proyectos</h2>
+      <div id="grid-proyectos"></div>
+    </section>
+
+    <section id="experiencia">
+      <h2 id="titulo-experiencia">Experiencia laboral</h2>
+      <div id="acordeon-experiencia"></div>
+    </section>
+
+    <section id="educacion">
+      <h2 id="titulo-educacion">Educación</h2>
+      <div id="timeline-educacion"></div>
+    </section>
+
+    <section id="idiomas">
+      <h2 id="titulo-idiomas">Idiomas</h2>
+      <div id="lista-idiomas"></div>
+    </section>
+
+    <section id="certificaciones">
+      <h2 id="titulo-certificaciones">Certificaciones</h2>
+      <div id="grid-certificaciones"></div>
+    </section>
+
+    <section id="logros">
+      <h2 id="titulo-logros">Reconocimientos</h2>
+      <div id="lista-logros"></div>
+    </section>
+
+  </main>
+
+  <footer id="cv-footer">
+    <!-- JS pinta: enlaces, botón imprimir -->
+  </footer>
+
+  <button id="btn-subir" aria-label="Volver arriba">↑</button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
