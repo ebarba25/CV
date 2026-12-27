@@ -612,9 +612,7 @@ function dibujarCabecera() {
         <p class="titulo-prof">${t.subtitulo}</p>
       </div>
 
-      <div class="hero-contacto">
-        <span class="contacto-item">${datosPersonales.telefono}</span>
-        
+      <div class="hero-contacto">        
         <!-- Email ahora es clicable (abre la app de correo) -->
         <a class="contacto-item" href="mailto:${datosPersonales.email}">${datosPersonales.email}</a>
         
@@ -734,7 +732,6 @@ function quitarResaltado() {
   });
 }
 
-// PROYECTOS
 // PROYECTOS
 function dibujarProyectos() {
   const contenedor = document.getElementById("grid-proyectos");
