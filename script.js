@@ -323,6 +323,7 @@ const traducciones = {
 // Aquí van los datos que NO cambian de idioma (nombres propios, fechas, números)
 const datosPersonales = {
   nombre: "Eva Barba Garcia",
+  email: "evabg10@gmail.com",
   linkedin: "https://linkedin.com/in/eva-barba",
   github: "https://github.com/ebarba25",
 };
@@ -652,7 +653,7 @@ function dibujarCabecera() {
 
       <div class="hero-contacto">        
         <!-- Email ahora es clicable (abre la app de correo) -->
-        <a class="contacto-item" href="mailto:${datosPersonales.email}">${datosPersonales.email}</a>
+        <a class="contacto-item" href="mailto:${datosPersonales.email}">Email</a>
         
         <!-- Enlaces a redes -->
         <a class="contacto-item" href="${datosPersonales.linkedin}" target="_blank" rel="noopener">LinkedIn</a>
@@ -681,17 +682,6 @@ function escribirLetraALetra(texto) {
   }
 
   return html;
-}
-
-function copiarEmail() {
-  navigator.clipboard.writeText(datosPersonales.email).then(() => {
-    let boton = document.getElementById("btn-copiar-email");
-    let textoOriginal = boton.textContent;
-    boton.textContent = t.copiado;
-    setTimeout(() => {
-      boton.textContent = textoOriginal;
-    }, 2000);
-  });
 }
 
 // PERFIL
