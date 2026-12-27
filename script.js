@@ -653,7 +653,7 @@ function dibujarCabecera() {
 
       <div class="hero-contacto">        
         <!-- Email ahora es clicable (abre la app de correo) -->
-        <a class="contacto-item" href="mailto:${datosPersonales.email}">Email</a>
+        <a class="contacto-item" href="mailto:${datosPersonales.email}">${datosPersonales.email}</a>
         
         <!-- Enlaces a redes -->
         <a class="contacto-item" href="${datosPersonales.linkedin}" target="_blank" rel="noopener">LinkedIn</a>
