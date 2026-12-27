@@ -37,9 +37,8 @@ const traducciones = {
     // Cabecera
     subtitulo: "Desarrolladora Web Front-end | UI/UX & Maquetación",
     resumen:
-      "Desarrolladora Web Front-end con el Certificado de Profesionalidad IFCD0110 y graduada en Técnicas de Interacción Digital y Multimedia. Especializada en maquetación web (HTML5, CSS3, JavaScript), programación con PHP y bases de datos SQL, integración de gestores de contenido (WordPress) y diseño de interfaces (UI/UX). Con conocimientos de programación orientada a objetos (POO), buenas prácticas de seguridad web y control de versiones con Git/GitHub, busco aportar creatividad, capacidad de trabajo en equipo y resolución de problemas en un entorno digital.",
-
-    // Experiencia
+      "Profesional del ámbito digital, graduada en Técnicas de Interacción Digital y Multimedia y con formación en desarrollo web (IFCD0110). Experiencia en proyectos web, diseño gráfico, edición multimedia y creación de contenidos digitales. Con conocimientos de diseño UI/UX, herramientas Adobe y tecnologías web. Persona creativa, proactiva, organizada y con capacidad de adaptación y aprendizaje.",
+    
     exp1Puesto: "Técnico en Creación de Vídeos Promocionales (Prácticas)",
     exp1Tareas: [
       "Planificación, grabación, montaje y postproducción de vídeo promocional para redes sociales y plataformas web.",
@@ -50,6 +49,11 @@ const traducciones = {
       "Diseño de interfaces de usuario (UI/UX) y creación de prototipos web.",
       "Estructuración de la arquitectura de la información y apoyo operativo en el desarrollo de sitios web.",
       "Actualización de contenidos digitales corporativos.",
+    ],
+    exp3Puesto: "Desarrolladora Web (Prácticas)",
+    exp3Tareas: [
+      "Desarrollo y maquetación de dos proyectos web utilizando WordPress y Elementor.",
+      "Optimización y mejora de sitios web, aplicando herramientas como Yoast SEO.",
     ],
 
     // Educación
@@ -71,6 +75,11 @@ const traducciones = {
     catMultimedia: "Edición Multimedia",
     catOfimatica: "Ofimática",
     catTransversales: "Transversales",
+    catSEO: "SEO y Optimización Web",
+    compProactividad: "Proactividad",
+    compDetalle: "Atención al detalle",
+    compOptimizacion: "Optimización web",
+    compPosicionamiento: "Posicionamiento orgánico",
 
     // Competencias que cambian de idioma
     compSeguridad: "Seguridad web (nociones)",
@@ -137,8 +146,8 @@ const traducciones = {
 
     subtitulo: "Desenvolupadora Web Front-end | UI/UX & Maquetació",
     resumen:
-      "Desenvolupadora Web Front-end amb el Certificat de Professionalitat IFCD0110 i graduada en Tècniques d'Interacció Digital i Multimèdia. Especialitzada en maquetació web (HTML5, CSS3, JavaScript), programació amb PHP i bases de dades SQL, integració de gestors de continguts (WordPress) i disseny d'interfícies (UI/UX). Amb coneixements de programació orientada a objectes (POO), bones pràctiques de seguretat web i control de versions amb Git/GitHub, busco aportar creativitat, capacitat de treball en equip i resolució de problemes en un entorn digital.",
-
+      "Professional de l'àmbit digital, graduada en Tècniques d'Interacció Digital i Multimèdia i amb formació en desenvolupament web (IFCD0110). Experiència en projectes web, disseny gràfic, edició multimèdia i creació de continguts digitals. Amb coneixements de disseny UI/UX, eines Adobe i tecnologies web. Persona creativa, proactiva, organitzada i amb capacitat d'adaptació i aprenentatge.",
+    
     exp1Puesto: "Tècnic en Creació de Vídeos Promocionals (Pràctiques)",
     exp1Tareas: [
       "Planificació, gravació, muntatge i postproducció de vídeo promocional per a xarxes socials i plataformes web.",
@@ -149,6 +158,11 @@ const traducciones = {
       "Disseny d'interfícies d'usuari (UI/UX) i creació de prototips web.",
       "Estructuració de l'arquitectura de la informació i suport operatiu en el desenvolupament de llocs web.",
       "Actualització de continguts digitals corporatius.",
+    ],
+    exp3Puesto: "Desenvolupadora Web (Pràctiques)",
+    exp3Tareas: [
+      "Desenvolupament i maquetació de dos projectes web utilitzant WordPress i Elementor.",
+      "Optimització i millora de llocs web, aplicant eines com Yoast SEO.",
     ],
 
     edu1Titulo: "Certificat de Professionalitat de Confecció i Publicació de Pàgines Web (IFCD0110)",
@@ -168,6 +182,11 @@ const traducciones = {
     catMultimedia: "Edició Multimèdia",
     catOfimatica: "Ofimàtica",
     catTransversales: "Transversals",
+    catSEO: "SEO i Optimització Web",
+    compProactividad: "Proactivitat",
+    compDetalle: "Atenció al detall",
+    compOptimizacion: "Optimització web",
+    compPosicionamiento: "Posicionament orgànic",
 
     compSeguridad: "Seguretat web (nocions)",
     compEquipo: "Treball en equip",
@@ -230,7 +249,7 @@ const traducciones = {
 
     subtitulo: "Front-end Web Developer | UI/UX & Layout",
     resumen:
-      "Front-end Web Developer with the IFCD0110 Professional Certificate and a degree in Digital Interaction and Multimedia Techniques. Specialised in web layout (HTML5, CSS3, JavaScript), PHP and SQL database programming, CMS integration (WordPress), and interface design (UI/UX). With knowledge of object-oriented programming (OOP), good web security practices, and version control with Git/GitHub, I aim to bring creativity, teamwork, and problem-solving skills to a digital environment.",
+      "Digital professional with a degree in Digital Interaction and Multimedia Techniques and training in web development (IFCD0110). Experience in web projects, graphic design, multimedia editing and digital content creation. Knowledge of UI/UX design, Adobe tools and web technologies. Creative, proactive and organised, with a strong capacity for adaptation and learning.",
 
     exp1Puesto: "Promotional Video Production Technician (Internship)",
     exp1Tareas: [
@@ -242,6 +261,11 @@ const traducciones = {
       "User interface design (UI/UX) and creation of web prototypes.",
       "Information architecture structuring and operational support in website development.",
       "Updating corporate digital content.",
+    ],
+    exp3Puesto: "Web Developer (Internship)",
+    exp3Tareas: [
+      "Development and layout of two web projects using WordPress and Elementor.",
+      "Website optimisation and improvement, applying tools such as Yoast SEO.",
     ],
 
     edu1Titulo: "Professional Certificate in Web Page Design and Publishing (IFCD0110)",
@@ -260,6 +284,11 @@ const traducciones = {
     catMultimedia: "Multimedia Editing",
     catOfimatica: "Office Tools",
     catTransversales: "Soft Skills",
+    catSEO: "SEO & Web Optimisation",
+    compProactividad: "Proactivity",
+    compDetalle: "Attention to detail",
+    compOptimizacion: "Web optimisation",
+    compPosicionamiento: "Organic search ranking",
 
     compSeguridad: "Web security (basics)",
     compEquipo: "Teamwork",
@@ -301,6 +330,7 @@ const datosPersonales = {
 const experiencia = [
   { id: "exp1", clavePuesto: "exp1Puesto", claveTareas: "exp1Tareas", empresa: "Llotja", periodo: "2021" },
   { id: "exp2", clavePuesto: "exp2Puesto", claveTareas: "exp2Tareas", empresa: "Indian Webs", periodo: "2017" },
+  { id: "exp3", clavePuesto: "exp3Puesto", claveTareas: "exp3Tareas", empresa: "TLL Media Solutions", periodo: "2026" },
 ];
 
 const educacion = [
@@ -309,8 +339,8 @@ const educacion = [
     claveTitulo: "edu1Titulo",
     claveDetalle: "edu1Detalle",
     centro: "Centre d'Estudis Politècnics Barcelona",
-    inicio: 2025,
-    fin: null,
+    inicio: 2026,
+    fin: 2026,
   },
   {
     id: "edu2",
@@ -332,6 +362,7 @@ const categorias = [
   { slug: "multimedia", clave: "catMultimedia" },
   { slug: "ofimatica", clave: "catOfimatica" },
   { slug: "transversales", clave: "catTransversales" },
+  { slug: "seo", clave: "catSEO" },
 ];
 
 // Si la competencia tiene "clave", se traduce. Si tiene "nombre", es un
@@ -345,6 +376,8 @@ const competencias = [
   { nombre: "POO", categoria: "lenguajes" },
 
   { nombre: "WordPress", categoria: "web" },
+  { nombre: "Elementor", categoria: "web" },
+  { nombre: "Avada", categoria: "web" },
   { nombre: "Responsive Design", categoria: "web" },
   { clave: "compSeguridad", categoria: "web" },
 
@@ -356,6 +389,7 @@ const competencias = [
   { nombre: "Illustrator", categoria: "diseno" },
   { nombre: "InDesign", categoria: "diseno" },
   { nombre: "Canva", categoria: "diseno" },
+  { nombre: "UI/UX Web", categoria: "diseno" },
 
   { nombre: "Adobe Premiere Pro", categoria: "multimedia" },
   { nombre: "After Effects", categoria: "multimedia" },
@@ -366,7 +400,13 @@ const competencias = [
   { clave: "compEquipo", categoria: "transversales" },
   { clave: "compOrganizacion", categoria: "transversales" },
   { clave: "compAdaptabilidad", categoria: "transversales" },
+  { clave: "compProactividad", categoria: "transversales" },
+  { clave: "compDetalle", categoria: "transversales" },
   { clave: "compAtencion", categoria: "transversales" },
+
+  { nombre: "Yoast SEO", categoria: "seo" },
+  { clave: "compOptimizacion", categoria: "seo" },
+  { clave: "compPosicionamiento", categoria: "seo" },
 ];
 
 const idiomas = [
@@ -830,18 +870,21 @@ function dibujarEducacion() {
   for (let i = 0; i < educacion.length; i++) {
     let estudio = educacion[i];
 
-    let finTexto;
-    if (estudio.fin) {
-      finTexto = estudio.fin;
+    // Si empieza y acaba el mismo año, se muestra una sola vez
+    let periodo;
+    if (estudio.fin === null) {
+      periodo = `${estudio.inicio}–${t.actualmente}`;
+    } else if (estudio.inicio === estudio.fin) {
+      periodo = estudio.inicio;
     } else {
-      finTexto = t.actualmente;
+      periodo = `${estudio.inicio}–${estudio.fin}`;
     }
 
     html += `
       <div class="hito-educacion" id="edu-${estudio.id}">
         <button class="cabecera-hito" data-id="${estudio.id}">
           <h3>${t[estudio.claveTitulo]}</h3>
-          <span>${estudio.centro} · ${estudio.inicio}–${finTexto}</span>
+          <span>${estudio.centro} · ${periodo}</span>
         </button>
         <p class="detalle-hito">${t[estudio.claveDetalle]}</p>
       </div>
@@ -900,7 +943,7 @@ function dibujarIdiomas() {
     `;
   }
 
-  contenedor.innerHTML = html;
+   contenedor.innerHTML = html;
 
   let tarjetas = document.querySelectorAll(".tarjeta-idioma");
   tarjetas.forEach((tarjeta) => {
@@ -918,6 +961,13 @@ function dibujarIdiomas() {
       });
     });
   });
+
+  // En pantallas táctiles no hay hover: mostramos las barras ya llenas
+  if (window.matchMedia("(hover: none)").matches) {
+    document.querySelectorAll(".barra-relleno").forEach((barra) => {
+      barra.style.width = barra.dataset.porcentaje + "%";
+    });
+  }
 }
 
 // CERTIFICACIONES
