@@ -294,8 +294,6 @@ const traducciones = {
 // Aquí van los datos que NO cambian de idioma (nombres propios, fechas, números)
 const datosPersonales = {
   nombre: "Eva Barba Garcia",
-  telefono: "689211877",
-  email: "evabg10@gmail.com",
   linkedin: "https://linkedin.com/in/eva-barba",
   github: "https://github.com/ebarba25",
 };
